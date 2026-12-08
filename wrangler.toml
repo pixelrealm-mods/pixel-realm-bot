@@ -1,0 +1,15 @@
+name = "pixel-realm-bot"
+main = "worker41.js"
+compatibility_date = "2026-12-06"
+keep_vars = true
+
+[observability]
+enabled = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "pixel-realm-db"
+database_id = "eb0418f5-e0b8-4fb9-88c9-6479aad8c660"
+
+[ai]
+binding = "AI"
